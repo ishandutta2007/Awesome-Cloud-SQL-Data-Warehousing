@@ -1,2 +1,76 @@
 # Awesome-Cloud-SQL-Data-Warehousing
 
+# Top Cloud SQL Data Warehousing Tools Ecosystem
+
+<p align="center">
+  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+  <img src="https://shields.io" alt="Stars"/>
+  <img src="https://shields.io" alt="Forks"/>
+  <img src="https://shields.io" alt="Issues"/>
+  <img src="https://shields.io" alt="License"/>
+  <img src="https://shields.io" alt="PRs Welcome"/>
+  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+</p>
+
+---
+
+# 🚀 Awesome Cloud SQL Data Warehousing
+
+> 🌟 A curated directory of leading Cloud SQL Data Warehousing platforms, Elastic MPP & Serverless Lakehouse engines, and open-source columnar OLAP & MPP SQL warehouses (`ClickHouse`, `DuckDB`, `Apache Doris`, `StarRocks`, `Trino`, `Presto`, `Greenplum`, `Apache Pinot`, `Apache Druid`) and open table/transformation (`Apache Iceberg`, `Delta Lake`, `dbt Core`) repositories.
+
+---
+
+## 📌 Overview
+
+Modern **Cloud SQL Data Warehousing** platforms separate elastic, serverless MPP compute clusters from durable cloud object storage (**S3**, **GCS**, **ADLS**) to deliver petabyte-scale analytical throughput, sub-second BI concurrency, and native AI/Vector SQL queries without upfront hardware sizing.
+
+This repository tracks the modern Cloud SQL Data Warehousing landscape across two distinct layers:
+- ☁️ **SaaS / Hosted Platforms**: Enterprise cloud data warehouses, serverless SQL warehouses, and federated lakehouse engines (e.g., Amazon Redshift, Google BigQuery, Databricks SQL Warehouses, Snowflake Virtual Warehouses, Starburst Galaxy, Teradata VantageCloud, ClickHouse Cloud, Dremio, Firebolt, MotherDuck).
+- 🛠️ **Open-Source GitHub Projects**: Columnar OLAP & MPP SQL warehouses (`ClickHouse`, `DuckDB`, `Apache Doris`, `StarRocks`, `Apache Pinot`, `Apache Druid`, `Greenplum`), federated distributed SQL engines (`Trino`, `Presto`, `Apache Spark`, `Apache DataFusion`), open table formats (`Apache Iceberg`, `Delta Lake`, `Apache Hudi`), and warehouse transformation frameworks (`dbt Core`, `SQLMesh`).
+
+---
+
+## 📑 Table of Contents
+
+- [💡 Core Cloud SQL Data Warehousing Concepts](#-core-cloud-sql-data-warehousing-concepts)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+  - [Top Open-Source Repositories (Ranked by Stars)](#-top-open-source-repositories-ranked-by-stars)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚖️ Disclaimer](#️-disclaimer)
+
+---
+
+## 💡 Core Cloud SQL Data Warehousing Concepts
+
+| Concept / Mechanism | Full Form / Standard | Primary Focus |
+|:---|:---|:---|
+| **Separation of Storage & Compute** | Stateless Elastic Virtual Warehouses + Cloud Object Storage (`S3 / GCS / ADLS`) | ⚡ Independently scaling multi-cluster compute nodes up, down, or to zero without copying or sharding underlying data. |
+| **Vectorized Columnar & SIMD Execution** | Column-Oriented Compression + LLVM / C++ Vectorized Query Engines (`Photon`, `Velox`) | 🚀 Scanning billions of rows per second using CPU cache locality, late materialization, and zone-map pruning. |
+| **Open Lakehouse Interoperability** | `Apache Iceberg`, `Delta Lake`, `Apache Parquet` & Zero-ETL Streaming | 🧊 Querying open object-storage tables directly alongside managed warehouse tables with ACID transactions and time travel. |
+
+---
+
+## 📊 Sector Overview & Market Dynamics
+
+> The global Cloud Data Warehousing and Lakehouse analytics market exceeds **$36 billion+** in 2026 and is projected to surpass **$88 billion by 2033** (**13.6%+ CAGR**), propelled by AI/RAG analytical pipelines, Apache Iceberg standardization, and real-time sub-second BI requirements. Hyperscale and cloud warehouse leaders (**Snowflake**, **Databricks**, **Google BigQuery**, **Amazon Redshift**, **Teradata VantageCloud**, **Starburst Galaxy**, **ClickHouse Cloud**, **Dremio**, **Firebolt**, **MotherDuck**) anchor commercial deployments, while open-source engines (**ClickHouse**, **DuckDB**, **Apache Doris**, **StarRocks**, **Trino**, **Apache Iceberg**, **dbt Core**) empower organizations to run sovereign, ultra-fast SQL warehouses anywhere.
+
+---
+
+## ☁️ SaaS / Hosted Platforms
+
+Below is a detailed comparison of commercial Cloud SQL Data Warehousing and Serverless Lakehouse platforms. Platforms are **sorted by size (market cap/valuation/parent scale, descending)**:
+
+| Product | Company Size (Valuation / Funding / Scale) | Focus & Core Features | Architecture, Formats & SQL Capabilities | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
+|:---|:---|:---|:---|:---|:---|
+| **[Amazon Redshift (& Redshift Serverless)](https://amazon.com)** | **~$2T+ Parent Market Cap** (NASDAQ: AMZN) | 🟧 AWS's petabyte-scale cloud data warehouse featuring Redshift Serverless, RA3 managed storage, Zero-ETL from Aurora/DynamoDB, and Redshift Spectrum. | MPP Columnar, RA3 S3-backed storage, Apache Iceberg, Parquet, Zero-ETL, Redshift ML | **Pay-as-you-go** (Serverless from **$0.375/RPU-hr**; `ra3.large` nodes from **~$0.54/hr** + managed storage) | **Permanent Free Tier**: **$300 in free Redshift Serverless credits** (90 days) + 750 hrs/mo `dc2.large` trial |
+| **[Google BigQuery](https://google.com)** | **~$2T+ Parent Market Cap** (NASDAQ: GOOGL) | ☁️ Fully managed, serverless enterprise data warehouse with decoupled Colossus storage, BI Engine in-memory acceleration, and BigQuery ML. | Dremel MPP execution, Capacitor columnar, Apache Iceberg, Delta Lake, Parquet, BigQuery Omni | **On-demand ($6.25/TiB scanned)** or **Capacity Editions** (from **$0.04/slot-hour**; storage ~$20/TB/mo) | **Permanent Free Tier**: **1 TiB query processing/mo** + **10 GB active storage/mo** free forever (+$300 GCP trial) |
+| **[Databricks SQL Warehouses](https://databricks.com)** | **$190B Valuation** ($7B+ revenue run-rate; private decacorn) | 🧱 Serverless data warehouse built on the Databricks Data Intelligence Platform, powered by the C++ **Photon** vectorized engine and Unity Catalog. | Photon C++ Vectorized Engine, Delta Lake, Apache Iceberg, Parquet, AI/BI Genie, Lakehouse Federation | **Consumption-based (DBUs)** (Serverless SQL starting around **$0.22–$0.70/DBU** + cloud compute/storage) | **Permanent Free Tier / Trial**: Databricks Free Edition + **14-day full enterprise free trial** |
+| **[Snowflake Virtual Warehouses](https://snowflake.com)** | **~$90B–$120B Public Market Cap** (NYSE: SNOW) | ❄️ Multi-cloud SQL data warehouse renowned for instant-scaling isolated Virtual Warehouses, zero-copy data sharing, Iceberg tables, and Cortex AI. | Multi-Cluster Shared Data Architecture, ANSI SQL, Apache Iceberg, Snowpark, Dynamic Tables | **Consumption-based** (Compute from **$2.00/credit** Standard; Storage pass-through **~$23/TB-month**) | **No permanent free tier**; **30-day free trial** with **$400 in free compute and storage credits** |
+| **[Starburst Galaxy](https://starburst.io)** | **$3.35B Valuation** ($414M+ raised, Series D unicorn; Trino creators) | 🌟 Fully managed **Trino** MPP SQL warehouse & lakehouse engine querying S3, GCS, ADLS, Iceberg, and 50+ enterprise databases without data movement. | Distributed Trino MPP, Apache Iceberg, Delta Lake, Hive, Parquet, Warp Speed indexing | **Credit-based** (Starts at **$0.25/credit** on-demand; Enterprise custom-quoted with private networking) | **Permanent Free Tier**: Up to **$500 in free usage credits** / ongoing free developer tier for small clusters |
+| **[Teradata VantageCloud](https://teradata.com)** | **~$2.5B–$3.5B+ Public Market Cap** (NYSE: TDC) | 🟠 Enterprise multi-cloud data warehouse and analytics platform uniting ClearScape Analytics™, workload management, and hybrid cloud deployment. | Teradata MPP SQL, ClearScape Analytics, Apache Iceberg, Delta Lake, S3/Azure/GCP object stores | **Consumption / Capacity-based** (VantageCloud Lake metered by compute units & storage; Enterprise quoted) | **No permanent free tier**; **30-day free trial** with sample datasets and ClearScape Analytics sandbox |
+| **[ClickHouse Cloud](https://clickhouse.com)** | **$2B+ Valuation** ($300M+ raised, Series B/C unicorn) | ⚡ Serverless real-time columnar SQL warehouse backed by S3/GCS object storage, engineered for sub-second analytical queries and high-concurrency BI. | ClickHouse MergeTree on S3/GCS, Apache Iceberg, Delta Lake, Parquet, Vector Search, Materialized Views | **Usage-based** (Basic tier from **~$50–$65/mo** metered per compute unit-hr & compressed object storage) | **Permanent Free Tier / Trial**: **30-day free trial** with **$300 in cloud credits** (plus free developer tiers) |
