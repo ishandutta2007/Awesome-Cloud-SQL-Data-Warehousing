@@ -1,27 +1,19 @@
-# Awesome-Cloud-SQL-Data-Warehousing
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud SQL Data Warehousing Banner" width="100%"/>
+</p>
 
-## Top Cloud SQL Data Warehousing Tools Ecosystem
+# 🚀 Awesome Cloud SQL Data Warehousing
 
-
+## 🏆 Top Cloud SQL Data Warehousing, Serverless Lakehouse & OLAP Tools Ecosystem
 
 <p align="center">
-
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-  <img src="https://shields.io" alt="Stars"/>
-
-  <img src="https://shields.io" alt="Forks"/>
-
-  <img src="https://shields.io" alt="Issues"/>
-
-  <img src="https://shields.io" alt="License"/>
-
-  <img src="https://shields.io" alt="PRs Welcome"/>
-
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-SQL-Data-Warehousing/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-SQL-Data-Warehousing?style=social" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-SQL-Data-Warehousing/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-SQL-Data-Warehousing?style=social" alt="Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-SQL-Data-Warehousing/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-SQL-Data-Warehousing" alt="Issues"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-SQL-Data-Warehousing"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 
@@ -167,3 +159,31 @@ Below is a detailed comparison of commercial Cloud SQL Data Warehousing and Serv
 - **[Apache Iceberg](https://github.com/apache/iceberg)** [![GitHub Repo stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers) — Open table format for huge analytic datasets with ACID transactions, schema evolution, and time travel.
 - **[Delta Lake](https://github.com/delta-io/delta)** [![GitHub Repo stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers) — Open-source storage framework enabling ACID transactions and scalable metadata handling on cloud object storage.
 - **[Apache Pinot](https://github.com/apache/pinot)** [![GitHub Repo stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers) — Distributed OLAP datastore built to deliver low-latency, user-facing analytical SQL queries at scale.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-SQL-Data-Warehousing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-SQL-Data-Warehousing&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+🙏 **Thank you** for exploring **Awesome Cloud SQL Data Warehousing**! If you find this curated directory helpful for your data engineering, analytics, or cloud architecture workflows:
+
+- ⭐ **Star** this repository to bookmark it and help others discover it.
+- 🍴 **Fork** and **Share** it with your team and the broader data community.
+- ☕ **Buy me a coffee / Sponsor** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing curation and updates!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Feel free to open a Pull Request or Issue to add new Cloud SQL Data Warehousing platforms, update pricing/free-tier details, or suggest additional open-source OLAP and lakehouse projects.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free-tier limits, valuations, and market figures are compiled from publicly available sources and may change over time. Always verify current pricing and terms directly with each vendor.
